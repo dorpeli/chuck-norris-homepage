@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main Page</title>
+    <link rel="stylesheet" href="MainPage.css">
+</head>
+<body>
+    <!-- A: כותרת טקסטואלית עם שם ומספר ת.ז. -->
+    <header>
+        <h1>Name: Dori Orpeli, Id: 316049329</h1>
+    </header>
+    
+    <!-- B + C: טקסט קצר על צ'אק נוריס ותמונה רנדומלית -->
+    <section class="chuck-info">
+        <img id="chuckImage" alt="Chuck Norris Image">
+        <p>Chuck Norris is an American martial artist, actor and producer, known for his phenomenal abilities and endless jokes about him</p>
+    </section>
+    
+    <!-- D: טבלה עם סרטים של צ'אק נוריס -->
+    <section>
+        <div id="moviesTable"></div>
+    </section>
+    
+    <!-- E: אזור סינון -->
+    <section class="filter-area">
+        <input type="text" id="filterInput" placeholder="חפש סרט...">
+        <button id="filterBtn">Filter</button>
+    </section>
+    
+    <!-- F: איזור לבדיחת צ'אק נוריס -->
+    <section id="jokeArea"></section>
+    
+    <!-- G: כפתורים לפעולות -->
+    <section class="buttons">
+        <button id="getJoke">Get</button>
+        <button id="likeJoke">Like</button>
+        <button id="dislikeJoke">Dislike</button>
+        <button id="clearJoke">Clear</button>
+    </section>
+
+    <script src="chuckMovies.js"></script>
+    <script src="MainPage.js"></script> <!-- שים לב: רק קישור לקובץ JS -->
+</body>
+</html>
